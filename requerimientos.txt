@@ -1,0 +1,11 @@
+saludo depende la hora 
+saludo depende edad
+saluda con el nombre
+saluda depende el sexo 
+saluda diferentes idiomas 
+preguntas frecuentes -programa de becas -horario de atencion -Informacion de carreras 
+guia
+oferta academica 
+Al inicio mostrar un mensaje predeterminado "Hola bienvenido al saludador de la UCB"
+contactos 
+agregar IA*
